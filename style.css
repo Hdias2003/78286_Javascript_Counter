@@ -1,0 +1,63 @@
+/* General Reset */
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Center-align elements vertically and horizontally */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #fbc2eb 0%, #a6c1ee 100%);
+}
+
+#main-container {
+    text-align: center;
+}
+
+h1 {
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+}
+
+/* Counter display styling */
+#value {
+    font-size: 6rem;
+    font-weight: bold;
+    display: block;
+    margin-bottom: 2rem;
+    color: #222; /* Default zero color */
+}
+
+/* Button container and button styling */
+.button-container {
+    display: flex;
+    gap: 15px;
+}
+
+.btn {
+    background: white;
+    border: 2px solid #222;
+    padding: 10px 20px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.2s ease;
+}
+
+.btn:hover {
+    background: #222;
+    color: white;
+}
+
+/* Specific icon colors to match screenshot */
+.decrease i { color: #ff0000; }
+.reset i { color: #222; }
+.increase i { color: #008000; }
